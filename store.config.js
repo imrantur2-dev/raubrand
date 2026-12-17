@@ -11,10 +11,10 @@ window.STORE_CONFIG = {
 
   // --- данные ---
   // URL веб-приложения Apps Script (…/exec). Пусто — сайт покажет демо-каталог.
-  sheetApiUrl: '',
+  sheetApiUrl: 'https://script.google.com/macros/s/AKfycbwkGNyOvZbFpT8zgC5sSyq3g6cPHqjjeT9f1a0B5jEKAqSWvMJ9wz7hsQcvUijMVOKc/exec',
   cacheMinutes: 5,                // сколько минут браузер помнит каталог (потом тихо обновит)
   timeoutSeconds: 20,
-  demoCatalog: true,              // показывать демо, если таблица не подключена или недоступна
+  demoCatalog: false,             // true — показывать демо, если таблица не подключена или недоступна
   saveOrdersToSheet: true,        // записывать заказы на лист «Заказы»
   photoBase: '',              // для фото, указанных просто именем файла: trench.jpg
 
